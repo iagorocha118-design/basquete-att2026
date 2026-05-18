@@ -1,0 +1,7 @@
+{
+  "name": "ebasket-sniper-v21-deep-merge",
+  "private": true,
+  "scripts": {
+    "build": "echo ready"
+  }
+}
